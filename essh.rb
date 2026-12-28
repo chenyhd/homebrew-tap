@@ -5,21 +5,21 @@
 class Essh < Formula
   desc "Encrypted SSH client — store server credentials, connect by name"
   homepage "https://github.com/chenyhd/essh"
-  version "0.9.0"
+  version "0.9.1"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/chenyhd/essh/releases/download/v0.9.0/essh_0.9.0_darwin_amd64.tar.gz"
-      sha256 "2ed69887b2ea1921288969941740616d3bfbf16347fd31ba78c29c6b63fdbef2"
+      url "https://github.com/chenyhd/essh/releases/download/v0.9.1/essh_0.9.1_darwin_amd64.tar.gz"
+      sha256 "b7a1ed23df86c0b729d66010f4492f6724a02b907bfb7cae2f458bc0c07e8f07"
 
       define_method(:install) do
         bin.install "essh"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/chenyhd/essh/releases/download/v0.9.0/essh_0.9.0_darwin_arm64.tar.gz"
-      sha256 "d500f51657b79e5e6f0f92b1df299ce0045465b8262e0d7278da43437f69d767"
+      url "https://github.com/chenyhd/essh/releases/download/v0.9.1/essh_0.9.1_darwin_arm64.tar.gz"
+      sha256 "95816059060334bc7079a5168a08f93f7f0faf0b0733020b462379b61f85a0c0"
 
       define_method(:install) do
         bin.install "essh"
@@ -29,15 +29,15 @@ class Essh < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/chenyhd/essh/releases/download/v0.9.0/essh_0.9.0_linux_amd64.tar.gz"
-      sha256 "b6673b34f318bfaac252bafeb9aca1200720d9db2fbc6a6f19dd53a282bde633"
+      url "https://github.com/chenyhd/essh/releases/download/v0.9.1/essh_0.9.1_linux_amd64.tar.gz"
+      sha256 "ec9cf31a5f66e2b21306aa08ea2ad0477fd4f7094062d60cc2fc34e9d6bf8bb5"
       define_method(:install) do
         bin.install "essh"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/chenyhd/essh/releases/download/v0.9.0/essh_0.9.0_linux_arm64.tar.gz"
-      sha256 "fdaf3b7319d97c877a9b5048a600d6b0a0e6bd29b0f1f9215c63548095d1dbff"
+      url "https://github.com/chenyhd/essh/releases/download/v0.9.1/essh_0.9.1_linux_arm64.tar.gz"
+      sha256 "dade6a36eab7fda154aa4bd8d9f2d24ce49129a6cf355a81729e9b679d42fe87"
       define_method(:install) do
         bin.install "essh"
       end
